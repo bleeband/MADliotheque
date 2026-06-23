@@ -1,0 +1,6 @@
+[package]
+name = "MAD_TP1_H26"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
